@@ -1,0 +1,183 @@
+logging output to logs/2024-04-04_21-16-19.log
+/data/home/n7gonzalez/switch/switch_model/utilities/__init__.py:755: UserWarning: Failed to get Git Commit Hash.
+Detailed error log: Traceback (most recent call last):
+  File "/data/home/n7gonzalez/switch/switch_model/utilities/__init__.py", line 751, in wrapper
+    return func(*args, **kwargs)
+  File "/data/home/n7gonzalez/switch/switch_model/utilities/__init__.py", line 773, in get_git_commit
+    return run_command("git rev-parse HEAD")
+  File "/data/home/n7gonzalez/switch/switch_model/utilities/__init__.py", line 763, in run_command
+    return subprocess.check_output(command.split(" "), cwd=os.path.dirname(__file__)).strip().decode("UTF-8")
+  File "/usr/lib/python3.8/subprocess.py", line 415, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+  File "/usr/lib/python3.8/subprocess.py", line 516, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', 'rev-parse', 'HEAD']' returned non-zero exit status 128.
+
+/data/home/n7gonzalez/switch/switch_model/utilities/__init__.py:755: UserWarning: Failed to get Git Branch.
+Detailed error log: Traceback (most recent call last):
+  File "/data/home/n7gonzalez/switch/switch_model/utilities/__init__.py", line 751, in wrapper
+    return func(*args, **kwargs)
+  File "/data/home/n7gonzalez/switch/switch_model/utilities/__init__.py", line 768, in get_git_branch
+    return run_command("git rev-parse --abbrev-ref HEAD")
+  File "/data/home/n7gonzalez/switch/switch_model/utilities/__init__.py", line 763, in run_command
+    return subprocess.check_output(command.split(" "), cwd=os.path.dirname(__file__)).strip().decode("UTF-8")
+  File "/usr/lib/python3.8/subprocess.py", line 415, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+  File "/usr/lib/python3.8/subprocess.py", line 516, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', 'rev-parse', '--abbrev-ref', 'HEAD']' returned non-zero exit status 128.
+
+
+=======================================================================
+Switch 2.0.6, http://switch-model.org
+=======================================================================
+Arguments:
+log_run_to_file=True, logs_dir='logs', debug=True, inputs_dir='inputs', recommended=True, solver='gurobi', suffixes=['rc', 'dual', 'slack'], solver_manager='serial', solver_options_string='BarHomogeneous=1 FeasibilityTol=1e-5', solver_method='barrier', tee=True, outputs_dir='outputs', verbose=True, sig_figs_output=5, zero_cutoff_output=1e-05, sorted_output=True, graph=True
+Modules:
+switch_model, switch_model.timescales, switch_model.financials, switch_model.balancing.load_zones, switch_model.energy_sources.properties, switch_model.generators.core.build, switch_model.generators.core.dispatch, switch_model.reporting, switch_model.transmission.local_td, switch_model.generators.core.no_commit, switch_model.energy_sources.fuel_costs.markets, switch_model.transmission.transport.build, switch_model.transmission.transport.dispatch, switch_model.solve
+=======================================================================
+
+Model created in 0.05 s.
+Reading data...
+Data read in 0.02 s.
+
+Creating instance...
+Instance created from data in 0.05 s.
+
+Total time spent constructing model: 0.07 s.
+
+Solving model...
+Academic license - for non-commercial use only - expires 2025-02-05
+Using license file /home/n7gonzalez/gurobi.lic
+Read LP format model from file /tmp/tmp4cf3p8u3.pyomo.lp
+Reading time = 0.00 seconds
+x510: 558 rows, 507 columns, 1433 nonzeros
+Changed value of parameter QCPDual to 1
+   Prev: 0  Min: 0  Max: 1  Default: 0
+Changed value of parameter BarHomogeneous to 1
+   Prev: -1  Min: -1  Max: 1  Default: -1
+Changed value of parameter FeasibilityTol to 1e-05
+   Prev: 1e-06  Min: 1e-09  Max: 0.01  Default: 1e-06
+Changed value of parameter method to 2
+   Prev: -1  Min: -1  Max: 5  Default: -1
+Gurobi Optimizer version 9.1.1 build v9.1.1rc0 (linux64)
+Thread count: 32 physical cores, 64 logical processors, using up to 32 threads
+Optimize a model with 558 rows, 507 columns and 1433 nonzeros
+Model fingerprint: 0xf8fe2f08
+Variable types: 505 continuous, 2 integer (2 binary)
+Coefficient statistics:
+  Matrix range     [1e-01, 1e+05]
+  Objective range  [2e+01, 2e+04]
+  Bounds range     [4e-01, 2e+05]
+  RHS range        [4e-02, 1e+01]
+Presolve removed 358 rows and 279 columns
+Presolve time: 0.00s
+Presolved: 200 rows, 228 columns, 657 nonzeros
+Variable types: 226 continuous, 2 integer (2 binary)
+Root barrier log...
+
+Ordering time: 0.00s
+
+Barrier statistics:
+ AA' NZ     : 8.640e+02
+ Factor NZ  : 2.349e+03
+ Factor Ops : 3.339e+04 (less than 1 second per iteration)
+ Threads    : 1
+
+                  Objective                Residual
+Iter       Primal          Dual         Primal    Dual     Compl     Time
+   0   1.72718662e+09 -4.79277189e+08  2.34e+05 2.77e+01  1.54e+08     0s
+   1   6.56625716e+08 -3.23439261e+08  8.89e+04 1.35e+02  3.14e+07     0s
+   2   2.17284274e+08 -1.49231965e+08  8.48e+03 1.63e+00  3.09e+06     0s
+   3   2.48157995e+07 -3.54776995e+07  2.37e+02 1.36e-12  1.76e+05     0s
+   4   4.76107610e+06 -5.59271814e+06  3.90e+01 5.36e-13  2.50e+04     0s
+   5   6.61034083e+05 -8.63841915e+05  5.00e+00 3.14e-13  3.10e+03     0s
+   6   3.03471207e+05 -1.35961621e+05  1.57e+00 2.97e-13  8.52e+02     0s
+   7   2.23832120e+05 -3.10161091e+04  7.72e-01 2.91e-13  4.88e+02     0s
+   8   1.73222705e+05  3.93782447e+04  2.57e-01 4.24e-13  2.54e+02     0s
+   9   1.44910921e+05  9.86361761e+04  5.45e-02 5.38e-13  8.73e+01     0s
+  10   1.32441520e+05  1.10992324e+05  1.23e-02 7.53e-13  4.03e+01     0s
+  11   1.30569315e+05  1.23925270e+05  7.77e-03 7.44e-13  1.25e+01     0s
+  12   1.27942278e+05  1.25859781e+05  2.28e-03 1.49e-12  3.93e+00     0s
+  13   1.26793900e+05  1.26637427e+05  1.16e-04 1.67e-11  2.94e-01     0s
+  14   1.26716554e+05  1.26714208e+05  3.15e-06 1.51e-14  4.42e-03     0s
+  15   1.26714452e+05  1.26714450e+05  3.70e-09 6.41e-10  4.71e-06     0s
+  16   1.26714452e+05  1.26714452e+05  1.29e-11 2.49e-07  1.64e-08     0s
+  17   1.26714452e+05  1.26714452e+05  5.83e-14 5.36e-11  1.64e-14     0s
+
+Barrier solved model in 17 iterations and 0.01 seconds
+Optimal objective 1.26714452e+05
+
+
+Root relaxation: objective 1.267145e+05, 116 iterations, 0.01 seconds
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+*    0     0               0    126714.45170 126714.452  0.00%     -    0s
+
+Explored 0 nodes (116 simplex iterations) in 0.02 seconds
+Thread count was 32 (of 64 available processors)
+
+Solution count 1: 126714 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.267144517005e+05, best bound 1.267144517005e+05, gap 0.0000%
+Solved model. Total time spent in solver: 0.25 s.
+
+Optimization termination condition was optimal.
+Solver message: Model was solved to optimality (subject to tolerances), and an optimal solution is available.
+
+Executing post solve functions...
+Post solve processing completed in 0.05 s.
+Graphing modules:
+costs, energy_balance_duals, daily_demand, /data/home/n7gonzalez/switch/.switch/lib/python3.8/site-packages/plotnine/geoms/geom_path.py:75: PlotnineWarning: geom_path: Removed 4 rows containing missing values.
+/data/home/n7gonzalez/switch/.switch/lib/python3.8/site-packages/plotnine/geoms/geom_path.py:81: PlotnineWarning: geom_path: Each group consist of only one observation. Do you need to adjust the group aesthetic?
+demand, generation_capacity_per_period, buildout_gen_per_period, gen_buildout_per_tech_period, online_capacity_map, /data/home/n7gonzalez/switch/switch_model/tools/graph/maps.py:30: UserWarning: Packages geopandas, shapely or cartopy are missing, no maps will be created. If on Windows make sure you install them through conda.
+dispatch, curtailment, dispatch_per_scenario, curtailment_compare_scenarios, total_dispatch, energy_balance, /data/home/n7gonzalez/switch/switch_model/utilities/__init__.py:755: UserWarning: Failed to run a graphing function.
+Detailed error log: Traceback (most recent call last):
+  File "/data/home/n7gonzalez/switch/.switch/lib/python3.8/site-packages/pandas/core/indexes/base.py", line 3361, in get_loc
+    return self._engine.get_loc(casted_key)
+  File "pandas/_libs/index.pyx", line 76, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 108, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 5198, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 5206, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'StorageNetCharge'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/data/home/n7gonzalez/switch/switch_model/utilities/__init__.py", line 751, in wrapper
+    return func(*args, **kwargs)
+  File "/data/home/n7gonzalez/switch/switch_model/tools/graph/main.py", line 68, in wrapper
+    func(tools)
+  File "/data/home/n7gonzalez/switch/switch_model/generators/core/dispatch.py", line 790, in energy_balance
+    load["StorageNetCharge"] += load["discharge"]
+  File "/data/home/n7gonzalez/switch/.switch/lib/python3.8/site-packages/pandas/core/frame.py", line 3458, in __getitem__
+    indexer = self.columns.get_loc(key)
+  File "/data/home/n7gonzalez/switch/.switch/lib/python3.8/site-packages/pandas/core/indexes/base.py", line 3363, in get_loc
+    raise KeyError(key) from err
+KeyError: 'StorageNetCharge'
+
+curtailment_per_period, energy_balance_2, /data/home/n7gonzalez/switch/switch_model/utilities/__init__.py:755: UserWarning: Failed to run a graphing function.
+Detailed error log: Traceback (most recent call last):
+  File "/data/home/n7gonzalez/switch/switch_model/utilities/__init__.py", line 751, in wrapper
+    return func(*args, **kwargs)
+  File "/data/home/n7gonzalez/switch/switch_model/tools/graph/main.py", line 68, in wrapper
+    func(tools)
+  File "/data/home/n7gonzalez/switch/switch_model/generators/core/dispatch.py", line 929, in graph_energy_balance_2
+    load = tools.get_dataframe("load_balance.csv", usecols=[
+  File "/data/home/n7gonzalez/switch/switch_model/tools/graph/main.py", line 457, in get_dataframe
+    df = df[usecols]
+  File "/data/home/n7gonzalez/switch/.switch/lib/python3.8/site-packages/pandas/core/frame.py", line 3464, in __getitem__
+    indexer = self.loc._get_listlike_indexer(key, axis=1)[1]
+  File "/data/home/n7gonzalez/switch/.switch/lib/python3.8/site-packages/pandas/core/indexing.py", line 1314, in _get_listlike_indexer
+    self._validate_read_indexer(keyarr, indexer, axis)
+  File "/data/home/n7gonzalez/switch/.switch/lib/python3.8/site-packages/pandas/core/indexing.py", line 1377, in _validate_read_indexer
+    raise KeyError(f"{not_found} not in index")
+KeyError: "['zone_demand_mw'] not in index"
+
+dispatch_map, /data/home/n7gonzalez/switch/switch_model/tools/graph/maps.py:30: UserWarning: Packages geopandas, shapely or cartopy are missing, no maps will be created. If on Windows make sure you install them through conda.
+transmission_capacity, transmission_map, transmission_buildout, transmission_limit_duals, transmission_dispatch, 
+Took 2.92 s to generate all graphs.
+Total time spent running SWITCH: 3.51 s.

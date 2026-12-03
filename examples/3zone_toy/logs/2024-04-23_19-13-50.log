@@ -1,0 +1,307 @@
+logging output to logs/2024-04-23_19-13-50.log
+/db2_data/ream_data/home/n7gonzalez/switch/switch_model/utilities/__init__.py:755: UserWarning: Failed to get Git Commit Hash.
+Detailed error log: Traceback (most recent call last):
+  File "/db2_data/ream_data/home/n7gonzalez/switch/switch_model/utilities/__init__.py", line 751, in wrapper
+    return func(*args, **kwargs)
+  File "/db2_data/ream_data/home/n7gonzalez/switch/switch_model/utilities/__init__.py", line 773, in get_git_commit
+    return run_command("git rev-parse HEAD")
+  File "/db2_data/ream_data/home/n7gonzalez/switch/switch_model/utilities/__init__.py", line 763, in run_command
+    return subprocess.check_output(command.split(" "), cwd=os.path.dirname(__file__)).strip().decode("UTF-8")
+  File "/usr/lib/python3.10/subprocess.py", line 421, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+  File "/usr/lib/python3.10/subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', 'rev-parse', 'HEAD']' returned non-zero exit status 128.
+
+/db2_data/ream_data/home/n7gonzalez/switch/switch_model/utilities/__init__.py:755: UserWarning: Failed to get Git Branch.
+Detailed error log: Traceback (most recent call last):
+  File "/db2_data/ream_data/home/n7gonzalez/switch/switch_model/utilities/__init__.py", line 751, in wrapper
+    return func(*args, **kwargs)
+  File "/db2_data/ream_data/home/n7gonzalez/switch/switch_model/utilities/__init__.py", line 768, in get_git_branch
+    return run_command("git rev-parse --abbrev-ref HEAD")
+  File "/db2_data/ream_data/home/n7gonzalez/switch/switch_model/utilities/__init__.py", line 763, in run_command
+    return subprocess.check_output(command.split(" "), cwd=os.path.dirname(__file__)).strip().decode("UTF-8")
+  File "/usr/lib/python3.10/subprocess.py", line 421, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+  File "/usr/lib/python3.10/subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['git', 'rev-parse', '--abbrev-ref', 'HEAD']' returned non-zero exit status 128.
+
+
+=======================================================================
+Switch 2.0.6, http://switch-model.org
+=======================================================================
+Arguments:
+log_run_to_file=True, logs_dir='logs', debug=True, inputs_dir='inputs', recommended=True, solver='gurobi', suffixes=['rc', 'dual', 'slack'], solver_manager='serial', solver_options_string='BarHomogeneous=1 FeasibilityTol=1e-5', solver_method='barrier', tee=True, outputs_dir='outputs', verbose=True, sig_figs_output=5, zero_cutoff_output=1e-05, sorted_output=True, graph=True
+Modules:
+switch_model, switch_model.timescales, switch_model.financials, switch_model.balancing.load_zones, switch_model.energy_sources.properties, switch_model.generators.core.build, switch_model.generators.core.dispatch, switch_model.reporting, switch_model.transmission.local_td, switch_model.generators.core.no_commit, switch_model.energy_sources.fuel_costs.markets, switch_model.transmission.transport.build, switch_model.transmission.transport.dispatch, switch_model.solve
+=======================================================================
+
+Model created in 0.08 s.
+Reading data...
+Data read in 0.08 s.
+
+Creating instance...
+Instance created from data in 0.05 s.
+
+Total time spent constructing model: 0.13 s.
+
+Solving model...
+Set parameter Username
+Academic license - for non-commercial use only - expires 2025-04-21
+Read LP format model from file /tmp/tmp_bcwwv5x.pyomo.lp
+Reading time = 0.00 seconds
+x510: 558 rows, 507 columns, 1433 nonzeros
+Set parameter QCPDual to value 1
+Set parameter BarHomogeneous to value 1
+Set parameter FeasibilityTol to value 1e-05
+Set parameter Method to value 2
+Gurobi Optimizer version 11.0.1 build v11.0.1rc0 (linux64 - "Ubuntu 22.04.4 LTS")
+
+CPU model: AMD EPYC 7313 16-Core Processor, instruction set [SSE2|AVX|AVX2]
+Thread count: 32 physical cores, 64 logical processors, using up to 32 threads
+
+Optimize a model with 558 rows, 507 columns and 1433 nonzeros
+Model fingerprint: 0xf8fe2f08
+Variable types: 505 continuous, 2 integer (2 binary)
+Coefficient statistics:
+  Matrix range     [1e-01, 1e+05]
+  Objective range  [2e+01, 2e+04]
+  Bounds range     [4e-01, 2e+05]
+  RHS range        [4e-02, 1e+01]
+Presolve removed 375 rows and 279 columns
+Presolve time: 0.01s
+Presolved: 183 rows, 228 columns, 623 nonzeros
+Variable types: 226 continuous, 2 integer (2 binary)
+Found heuristic solution: objective 126714.45170
+Root barrier log...
+
+Ordering time: 0.00s
+
+Barrier statistics:
+ AA' NZ     : 7.700e+02
+ Factor NZ  : 2.125e+03
+ Factor Ops : 3.067e+04 (less than 1 second per iteration)
+ Threads    : 1
+
+                  Objective                Residual
+Iter       Primal          Dual         Primal    Dual     Compl     Time
+   0   4.56582275e+08 -1.24810458e+10  6.81e+03 3.06e+03  1.52e+08     0s
+   1   1.84847147e+08 -4.41847594e+09  3.77e+03 1.46e-11  4.72e+07     0s
+   2   1.11773373e+07 -1.48744412e+09  1.95e+02 2.43e-11  4.48e+06     0s
+   3   1.63452493e+06 -2.25285979e+08  5.35e+00 1.47e-10  4.20e+05     0s
+   4   1.49603712e+06 -4.66539850e+07  2.63e+00 6.13e-11  9.67e+04     0s
+   5   1.05031102e+06 -1.90830603e+07  2.93e-01 4.32e-11  3.62e+04     0s
+   6   6.24007197e+05 -2.78087901e+06  3.69e-03 9.66e-12  5.84e+03     0s
+   7   4.20705988e+05 -5.90282420e+05  4.60e-04 4.69e-12  1.73e+03     0s
+   8   2.64560264e+05 -5.55891278e+04  1.35e-04 6.07e-12  5.48e+02     0s
+   9   2.00969275e+05  1.02360393e+04  6.90e-05 2.95e-12  3.27e+02     0s
+  10   1.66216872e+05  8.95403114e+04  3.62e-05 3.06e-12  1.31e+02     0s
+  11   1.42723500e+05  1.14438292e+05  1.32e-05 5.65e-12  4.85e+01     0s
+  12   1.31695141e+05  1.22541387e+05  3.67e-06 1.52e-11  1.57e+01     0s
+  13   1.27873348e+05  1.25830242e+05  7.93e-07 1.66e-11  3.50e+00     0s
+  14   1.26812894e+05  1.26597422e+05  5.85e-08 4.17e-11  3.69e-01     0s
+  15   1.26746652e+05  1.26712453e+05  1.93e-08 6.04e-10  5.86e-02     0s
+
+Barrier performed 15 iterations in 0.03 seconds (0.01 work units)
+Objective cutoff exceeded
+
+
+Root relaxation: interrupted, 0 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0          -    0      126714.452 126712.453  0.00%     -    0s
+
+Explored 1 nodes (0 simplex iterations) in 0.03 seconds (0.01 work units)
+Thread count was 32 (of 64 available processors)
+
+Solution count 1: 126714 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.267144517005e+05, best bound 1.267124533325e+05, gap 0.0016%
+Solved model. Total time spent in solver: 0.73 s.
+
+Optimization termination condition was optimal.
+Solver message: Model was solved to optimality (subject to tolerances), and an optimal solution is available.
+
+Executing post solve functions...
+/db2_data/ream_data/home/n7gonzalez/switch/switch_model/reporting/__init__.py:84: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+/db2_data/ream_data/home/n7gonzalez/switch/switch_model/reporting/__init__.py:84: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+/db2_data/ream_data/home/n7gonzalez/switch/switch_model/reporting/__init__.py:84: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+/db2_data/ream_data/home/n7gonzalez/switch/switch_model/reporting/__init__.py:84: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+/db2_data/ream_data/home/n7gonzalez/switch/switch_model/reporting/__init__.py:84: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+/db2_data/ream_data/home/n7gonzalez/switch/switch_model/reporting/__init__.py:84: FutureWarning: DataFrame.applymap has been deprecated. Use DataFrame.map instead.
+Post solve processing completed in 0.07 s.
+Graphing modules:
+costs, energy_balance_duals, daily_demand, /db2_data/ream_data/home/n7gonzalez/switch/switch_model/balancing/load_zones.py:275: FutureWarning: The default of observed=False is deprecated and will be changed to True in a future version of pandas. Pass observed=False to retain current behavior or observed=True to adopt the future default and silence this warning.
+/db2_data/ream_data/home/n7gonzalez/switch/switch_model/utilities/__init__.py:755: UserWarning: Failed to run a graphing function.
+Detailed error log: Traceback (most recent call last):
+  File "/db2_data/ream_data/home/n7gonzalez/switch/.switch/lib/python3.10/site-packages/pandas/core/groupby/groupby.py", line 1942, in _agg_py_fallback
+    res_values = self._grouper.agg_series(ser, alt, preserve_dtype=True)
+  File "/db2_data/ream_data/home/n7gonzalez/switch/.switch/lib/python3.10/site-packages/pandas/core/groupby/ops.py", line 864, in agg_series
+    result = self._aggregate_series_pure_python(obj, func)
+  File "/db2_data/ream_data/home/n7gonzalez/switch/.switch/lib/python3.10/site-packages/pandas/core/groupby/ops.py", line 885, in _aggregate_series_pure_python
+    res = func(group)
+  File "/db2_data/ream_data/home/n7gonzalez/switch/.switch/lib/python3.10/site-packages/pandas/core/groupby/groupby.py", line 2454, in <lambda>
+    alt=lambda x: Series(x, copy=False).mean(numeric_only=numeric_only),
+  File "/db2_data/ream_data/home/n7gonzalez/switch/.switch/lib/python3.10/site-packages/pandas/core/series.py", line 6549, in mean
+    return NDFrame.mean(self, axis, skipna, numeric_only, **kwargs)
+  File "/db2_data/ream_data/home/n7gonzalez/switch/.switch/lib/python3.10/site-packages/pandas/core/generic.py", line 12420, in mean
+    return self._stat_function(
+  File "/db2_data/ream_data/home/n7gonzalez/switch/.switch/lib/python3.10/site-packages/pandas/core/generic.py", line 12377, in _stat_function
+    return self._reduce(
+  File "/db2_data/ream_data/home/n7gonzalez/switch/.switch/lib/python3.10/site-packages/pandas/core/series.py", line 6457, in _reduce
+    return op(delegate, skipna=skipna, **kwds)
+  File "/db2_data/ream_data/home/n7gonzalez/switch/.switch/lib/python3.10/site-packages/pandas/core/nanops.py", line 147, in f
+    result = alt(values, axis=axis, skipna=skipna, **kwds)
+  File "/db2_data/ream_data/home/n7gonzalez/switch/.switch/lib/python3.10/site-packages/pandas/core/nanops.py", line 404, in new_func
+    result = func(values, axis=axis, skipna=skipna, mask=mask, **kwargs)
+  File "/db2_data/ream_data/home/n7gonzalez/switch/.switch/lib/python3.10/site-packages/pandas/core/nanops.py", line 720, in nanmean
+    the_sum = _ensure_numeric(the_sum)
+  File "/db2_data/ream_data/home/n7gonzalez/switch/.switch/lib/python3.10/site-packages/pandas/core/nanops.py", line 1701, in _ensure_numeric
+    raise TypeError(f"Could not convert string '{x}' to numeric")
+TypeError: Could not convert string 'NorthCentralSouth' to numeric
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/db2_data/ream_data/home/n7gonzalez/switch/switch_model/utilities/__init__.py", line 751, in wrapper
+    return func(*args, **kwargs)
+  File "/db2_data/ream_data/home/n7gonzalez/switch/switch_model/tools/graph/main.py", line 68, in wrapper
+    func(tools)
+  File "/db2_data/ream_data/home/n7gonzalez/switch/switch_model/balancing/load_zones.py", line 275, in demand
+    df = df.groupby(["season", "hour", "scenario_name", "time_row"], as_index=False).mean()
+  File "/db2_data/ream_data/home/n7gonzalez/switch/.switch/lib/python3.10/site-packages/pandas/core/groupby/groupby.py", line 2452, in mean
+    result = self._cython_agg_general(
+  File "/db2_data/ream_data/home/n7gonzalez/switch/.switch/lib/python3.10/site-packages/pandas/core/groupby/groupby.py", line 1998, in _cython_agg_general
+    new_mgr = data.grouped_reduce(array_func)
+  File "/db2_data/ream_data/home/n7gonzalez/switch/.switch/lib/python3.10/site-packages/pandas/core/internals/managers.py", line 1469, in grouped_reduce
+    applied = sb.apply(func)
+  File "/db2_data/ream_data/home/n7gonzalez/switch/.switch/lib/python3.10/site-packages/pandas/core/internals/blocks.py", line 393, in apply
+    result = func(self.values, **kwargs)
+  File "/db2_data/ream_data/home/n7gonzalez/switch/.switch/lib/python3.10/site-packages/pandas/core/groupby/groupby.py", line 1995, in array_func
+    result = self._agg_py_fallback(how, values, ndim=data.ndim, alt=alt)
+  File "/db2_data/ream_data/home/n7gonzalez/switch/.switch/lib/python3.10/site-packages/pandas/core/groupby/groupby.py", line 1946, in _agg_py_fallback
+    raise type(err)(msg) from err
+TypeError: agg function failed [how->mean,dtype->object]
+
+demand, /db2_data/ream_data/home/n7gonzalez/switch/switch_model/balancing/load_zones.py:297: FutureWarning: The default of observed=False is deprecated and will be changed to True in a future version of pandas. Pass observed=False to retain current behavior or observed=True to adopt the future default and silence this warning.
+generation_capacity_per_period, /db2_data/ream_data/home/n7gonzalez/switch/switch_model/generators/core/build.py:640: FutureWarning: The provided callable <function sum at 0x7f48da5528c0> is currently using DataFrameGroupBy.sum. In a future version of pandas, the provided callable will be used directly. To keep current behavior pass the string "sum" instead.
+/db2_data/ream_data/home/n7gonzalez/switch/switch_model/generators/core/build.py:652: FutureWarning: DataFrame.groupby with axis=1 is deprecated. Do `frame.T.groupby(...)` without axis instead.
+buildout_gen_per_period, /db2_data/ream_data/home/n7gonzalez/switch/switch_model/generators/core/build.py:692: FutureWarning: The default value of observed=False is deprecated and will change to observed=True in a future version of pandas. Specify observed=False to silence this warning and retain the current behavior
+/db2_data/ream_data/home/n7gonzalez/switch/switch_model/generators/core/build.py:692: FutureWarning: The provided callable <function sum at 0x7f48da5528c0> is currently using DataFrameGroupBy.sum. In a future version of pandas, the provided callable will be used directly. To keep current behavior pass the string "sum" instead.
+/db2_data/ream_data/home/n7gonzalez/switch/switch_model/generators/core/build.py:704: FutureWarning: DataFrame.groupby with axis=1 is deprecated. Do `frame.T.groupby(...)` without axis instead.
+gen_buildout_per_tech_period, /db2_data/ream_data/home/n7gonzalez/switch/switch_model/generators/core/build.py:760: FutureWarning: The default of observed=False is deprecated and will be changed to True in a future version of pandas. Pass observed=False to retain current behavior or observed=True to adopt the future default and silence this warning.
+online_capacity_map, /db2_data/ream_data/home/n7gonzalez/switch/switch_model/tools/graph/maps.py:30: UserWarning: Packages geopandas, shapely or cartopy are missing, no maps will be created. If on Windows make sure you install them through conda.
+dispatch, /db2_data/ream_data/home/n7gonzalez/switch/switch_model/tools/graph/main.py:663: FutureWarning: The default of observed=False is deprecated and will be changed to True in a future version of pandas. Pass observed=False to retain current behavior or observed=True to adopt the future default and silence this warning.
+/db2_data/ream_data/home/n7gonzalez/switch/switch_model/utilities/__init__.py:755: UserWarning: Failed to run a graphing function.
+Detailed error log: Traceback (most recent call last):
+  File "/db2_data/ream_data/home/n7gonzalez/switch/switch_model/utilities/__init__.py", line 751, in wrapper
+    return func(*args, **kwargs)
+  File "/db2_data/ream_data/home/n7gonzalez/switch/switch_model/tools/graph/main.py", line 68, in wrapper
+    func(tools)
+  File "/db2_data/ream_data/home/n7gonzalez/switch/switch_model/generators/core/dispatch.py", line 638, in graph_hourly_dispatch
+    tools.graph_time_matrix(
+  File "/db2_data/ream_data/home/n7gonzalez/switch/switch_model/tools/graph/main.py", line 663, in graph_time_matrix
+    df = df.groupby(["hour", "gen_type", "time_column", "time_row"], as_index=False).mean()
+  File "/db2_data/ream_data/home/n7gonzalez/switch/.switch/lib/python3.10/site-packages/pandas/core/groupby/groupby.py", line 2452, in mean
+    result = self._cython_agg_general(
+  File "/db2_data/ream_data/home/n7gonzalez/switch/.switch/lib/python3.10/site-packages/pandas/core/groupby/groupby.py", line 1998, in _cython_agg_general
+    new_mgr = data.grouped_reduce(array_func)
+  File "/db2_data/ream_data/home/n7gonzalez/switch/.switch/lib/python3.10/site-packages/pandas/core/internals/managers.py", line 1472, in grouped_reduce
+    applied = blk.apply(func)
+  File "/db2_data/ream_data/home/n7gonzalez/switch/.switch/lib/python3.10/site-packages/pandas/core/internals/blocks.py", line 393, in apply
+    result = func(self.values, **kwargs)
+  File "/db2_data/ream_data/home/n7gonzalez/switch/.switch/lib/python3.10/site-packages/pandas/core/groupby/groupby.py", line 1973, in array_func
+    result = self._grouper._cython_operation(
+  File "/db2_data/ream_data/home/n7gonzalez/switch/.switch/lib/python3.10/site-packages/pandas/core/groupby/ops.py", line 831, in _cython_operation
+    return cy_op.cython_operation(
+  File "/db2_data/ream_data/home/n7gonzalez/switch/.switch/lib/python3.10/site-packages/pandas/core/groupby/ops.py", line 541, in cython_operation
+    return values._groupby_op(
+  File "/db2_data/ream_data/home/n7gonzalez/switch/.switch/lib/python3.10/site-packages/pandas/core/arrays/categorical.py", line 2740, in _groupby_op
+    raise TypeError(f"{dtype} dtype does not support aggregation '{how}'")
+TypeError: category dtype does not support aggregation 'mean'
+
+curtailment, /db2_data/ream_data/home/n7gonzalez/switch/switch_model/tools/graph/main.py:663: FutureWarning: The default of observed=False is deprecated and will be changed to True in a future version of pandas. Pass observed=False to retain current behavior or observed=True to adopt the future default and silence this warning.
+/db2_data/ream_data/home/n7gonzalez/switch/switch_model/utilities/__init__.py:755: UserWarning: Failed to run a graphing function.
+Detailed error log: Traceback (most recent call last):
+  File "/db2_data/ream_data/home/n7gonzalez/switch/switch_model/utilities/__init__.py", line 751, in wrapper
+    return func(*args, **kwargs)
+  File "/db2_data/ream_data/home/n7gonzalez/switch/switch_model/tools/graph/main.py", line 68, in wrapper
+    func(tools)
+  File "/db2_data/ream_data/home/n7gonzalez/switch/switch_model/generators/core/dispatch.py", line 656, in graph_hourly_curtailment
+    tools.graph_time_matrix(
+  File "/db2_data/ream_data/home/n7gonzalez/switch/switch_model/tools/graph/main.py", line 663, in graph_time_matrix
+    df = df.groupby(["hour", "gen_type", "time_column", "time_row"], as_index=False).mean()
+  File "/db2_data/ream_data/home/n7gonzalez/switch/.switch/lib/python3.10/site-packages/pandas/core/groupby/groupby.py", line 2452, in mean
+    result = self._cython_agg_general(
+  File "/db2_data/ream_data/home/n7gonzalez/switch/.switch/lib/python3.10/site-packages/pandas/core/groupby/groupby.py", line 1998, in _cython_agg_general
+    new_mgr = data.grouped_reduce(array_func)
+  File "/db2_data/ream_data/home/n7gonzalez/switch/.switch/lib/python3.10/site-packages/pandas/core/internals/managers.py", line 1472, in grouped_reduce
+    applied = blk.apply(func)
+  File "/db2_data/ream_data/home/n7gonzalez/switch/.switch/lib/python3.10/site-packages/pandas/core/internals/blocks.py", line 393, in apply
+    result = func(self.values, **kwargs)
+  File "/db2_data/ream_data/home/n7gonzalez/switch/.switch/lib/python3.10/site-packages/pandas/core/groupby/groupby.py", line 1973, in array_func
+    result = self._grouper._cython_operation(
+  File "/db2_data/ream_data/home/n7gonzalez/switch/.switch/lib/python3.10/site-packages/pandas/core/groupby/ops.py", line 831, in _cython_operation
+    return cy_op.cython_operation(
+  File "/db2_data/ream_data/home/n7gonzalez/switch/.switch/lib/python3.10/site-packages/pandas/core/groupby/ops.py", line 541, in cython_operation
+    return values._groupby_op(
+  File "/db2_data/ream_data/home/n7gonzalez/switch/.switch/lib/python3.10/site-packages/pandas/core/arrays/categorical.py", line 2740, in _groupby_op
+    raise TypeError(f"{dtype} dtype does not support aggregation '{how}'")
+TypeError: category dtype does not support aggregation 'mean'
+
+dispatch_per_scenario, curtailment_compare_scenarios, total_dispatch, /db2_data/ream_data/home/n7gonzalez/switch/switch_model/generators/core/dispatch.py:717: FutureWarning: The provided callable <function sum at 0x7f48da5528c0> is currently using DataFrameGroupBy.sum. In a future version of pandas, the provided callable will be used directly. To keep current behavior pass the string "sum" instead.
+/db2_data/ream_data/home/n7gonzalez/switch/switch_model/generators/core/dispatch.py:729: FutureWarning: DataFrame.groupby with axis=1 is deprecated. Do `frame.T.groupby(...)` without axis instead.
+energy_balance, /db2_data/ream_data/home/n7gonzalez/switch/switch_model/utilities/__init__.py:755: UserWarning: Failed to run a graphing function.
+Detailed error log: Traceback (most recent call last):
+  File "/db2_data/ream_data/home/n7gonzalez/switch/.switch/lib/python3.10/site-packages/pandas/core/indexes/base.py", line 3805, in get_loc
+    return self._engine.get_loc(casted_key)
+  File "index.pyx", line 167, in pandas._libs.index.IndexEngine.get_loc
+  File "index.pyx", line 196, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7081, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7089, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'StorageNetCharge'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/db2_data/ream_data/home/n7gonzalez/switch/switch_model/utilities/__init__.py", line 751, in wrapper
+    return func(*args, **kwargs)
+  File "/db2_data/ream_data/home/n7gonzalez/switch/switch_model/tools/graph/main.py", line 68, in wrapper
+    func(tools)
+  File "/db2_data/ream_data/home/n7gonzalez/switch/switch_model/generators/core/dispatch.py", line 790, in energy_balance
+    load["StorageNetCharge"] += load["discharge"]
+  File "/db2_data/ream_data/home/n7gonzalez/switch/.switch/lib/python3.10/site-packages/pandas/core/frame.py", line 4102, in __getitem__
+    indexer = self.columns.get_loc(key)
+  File "/db2_data/ream_data/home/n7gonzalez/switch/.switch/lib/python3.10/site-packages/pandas/core/indexes/base.py", line 3812, in get_loc
+    raise KeyError(key) from err
+KeyError: 'StorageNetCharge'
+
+curtailment_per_period, /db2_data/ream_data/home/n7gonzalez/switch/switch_model/generators/core/dispatch.py:889: FutureWarning: The default of observed=False is deprecated and will be changed to True in a future version of pandas. Pass observed=False to retain current behavior or observed=True to adopt the future default and silence this warning.
+energy_balance_2, /db2_data/ream_data/home/n7gonzalez/switch/switch_model/utilities/__init__.py:755: UserWarning: Failed to run a graphing function.
+Detailed error log: Traceback (most recent call last):
+  File "/db2_data/ream_data/home/n7gonzalez/switch/switch_model/utilities/__init__.py", line 751, in wrapper
+    return func(*args, **kwargs)
+  File "/db2_data/ream_data/home/n7gonzalez/switch/switch_model/tools/graph/main.py", line 68, in wrapper
+    func(tools)
+  File "/db2_data/ream_data/home/n7gonzalez/switch/switch_model/generators/core/dispatch.py", line 929, in graph_energy_balance_2
+    load = tools.get_dataframe("load_balance.csv", usecols=[
+  File "/db2_data/ream_data/home/n7gonzalez/switch/switch_model/tools/graph/main.py", line 457, in get_dataframe
+    df = df[usecols]
+  File "/db2_data/ream_data/home/n7gonzalez/switch/.switch/lib/python3.10/site-packages/pandas/core/frame.py", line 4108, in __getitem__
+    indexer = self.columns._get_indexer_strict(key, "columns")[1]
+  File "/db2_data/ream_data/home/n7gonzalez/switch/.switch/lib/python3.10/site-packages/pandas/core/indexes/base.py", line 6200, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+  File "/db2_data/ream_data/home/n7gonzalez/switch/.switch/lib/python3.10/site-packages/pandas/core/indexes/base.py", line 6252, in _raise_if_missing
+    raise KeyError(f"{not_found} not in index")
+KeyError: "['zone_demand_mw'] not in index"
+
+dispatch_map, /db2_data/ream_data/home/n7gonzalez/switch/switch_model/tools/graph/maps.py:30: UserWarning: Packages geopandas, shapely or cartopy are missing, no maps will be created. If on Windows make sure you install them through conda.
+transmission_capacity, transmission_map, /db2_data/ream_data/home/n7gonzalez/switch/switch_model/tools/graph/maps.py:30: UserWarning: Packages geopandas, shapely or cartopy are missing, no maps will be created. If on Windows make sure you install them through conda.
+transmission_buildout, transmission_limit_duals, transmission_dispatch, /db2_data/ream_data/home/n7gonzalez/switch/switch_model/tools/graph/maps.py:30: UserWarning: Packages geopandas, shapely or cartopy are missing, no maps will be created. If on Windows make sure you install them through conda.
+
+Took 2.12 s to generate all graphs.
+Total time spent running SWITCH: 3.20 s.

@@ -1,0 +1,7 @@
+component,npv_cost
+AnnualCCSPipelineCosts,0
+FuelCostsPerPeriod,4.1397e+07
+GenVariableOMCostsInTP,1.3051e+07
+LocalTDFixedCosts,2.5309e+07
+TotalGenFixedCosts,4.5965e+07
+TxFixedCosts,9.9326e+05
