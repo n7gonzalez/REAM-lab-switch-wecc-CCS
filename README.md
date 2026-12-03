@@ -1,7 +1,7 @@
 # SWITCH for REAM
 
 Welcome! This repository contains the SWITCH electricity planning model adapted for the
-REAM research lab.
+UCSD REAM research lab.
 
 ## Available documentation
 
